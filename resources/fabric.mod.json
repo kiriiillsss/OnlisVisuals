@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "lumenvisuals",
+  "version": "1.0.0",
+  "name": "Lumen Visuals",
+  "description": "A customizable client HUD and local visual effects. Right Shift opens the editor.",
+  "environment": "client",
+  "mixins": ["lumen.mixins.json"],
+  "depends": {"fabricloader": ">=0.18.4", "minecraft": "1.21.11", "java": ">=21"}
+}
