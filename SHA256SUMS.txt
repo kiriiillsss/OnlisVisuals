@@ -1,0 +1,2 @@
+a24bcf94c4bdd0248674f36681d0fef83289fd71d54ca9bbd13d3cc3f04021ed  Artiks-Visuals.exe
+a9daf8e0f41a6833cd36a68c2dea155471c6c287e5f5a87d58957a77ea615cf3  Artiks.html
