@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[61,62)"
+license="All Rights Reserved"
+clientSideOnly=true
+
+[[mods]]
+modId="onlisvisuals"
+version="1.0.0"
+displayName="OnlisVisuals"
+authors="OnlisVisuals"
+displayTest="IGNORE_ALL_VERSION"
+description='''Client HUD and visual effects. Right Shift opens the menu.'''
+
+[[dependencies.onlisvisuals]]
+modId="forge"
+mandatory=true
+versionRange="[61.2.6,62)"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.onlisvisuals]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.21.11]"
+ordering="NONE"
+side="CLIENT"

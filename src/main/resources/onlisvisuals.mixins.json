@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8.7",
+  "package": "dev.onlis.visuals.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "GameRendererMixin", "GuiMixin", "LevelRendererMixin", "LevelTimeMixin",
+    "LocalPlayerMixin", "PacketMixin", "ItemInHandRendererMixin",
+    "EquipmentLayerRendererMixin", "OverlayTextureMixin", "CapeLayerMixin"
+  ],
+  "injectors": { "defaultRequire": 1 }
+}
