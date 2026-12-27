@@ -1,0 +1,44 @@
+plugins {
+    id 'java'
+    id 'net.minecraftforge.gradle' version '[7.0.3,8)'
+}
+
+group = 'io.github.kiriiillsss'
+version = '1.0.0'
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+minecraft {
+    mappings channel: 'official', version: '1.21.11'
+    runs {
+        configureEach { workingDir = layout.projectDirectory.dir('run') }
+        register('client')
+        register('server') { args '--nogui' }
+    }
+}
+repositories {
+    minecraft.mavenizer(it)
+    maven fg.forgeMaven
+    maven fg.minecraftLibsMaven
+    mavenCentral()
+}
+dependencies {
+    implementation minecraft.dependency('net.minecraftforge:forge:1.21.11-61.2.6')
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.compilerArgs.add('-proc:none')
+}
+jar {
+    archiveBaseName = 'SkyHook-Forge-1.21.11'
+    manifest { attributes('MixinConfigs': 'skyhook.mixins.json') }
+}
+tasks.register('checkLaunch', JavaExec) {
+    dependsOn testClasses
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'io.github.kiriiillsss.skyhook.LaunchCheck'
+}
+check.dependsOn checkLaunch
+
+// LaunchCheck runs as a standalone Java program without a test framework.
+tasks.named('test') { failOnNoDiscoveredTests = false }

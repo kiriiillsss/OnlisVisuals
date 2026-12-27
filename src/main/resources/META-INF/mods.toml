@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[61,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="skyhook"
+version="1.0.0"
+displayName="SkyHook"
+authors="kiriiillsss"
+description='''
+Забрось обычную удочку в стену или потолок. Когда появятся искры, нажми ПКМ ещё раз для рывка к крючку.'''
+
+[[dependencies.skyhook]]
+modId="forge"
+mandatory=true
+versionRange="[61,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.skyhook]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.21.11]"
+ordering="NONE"
+side="BOTH"
