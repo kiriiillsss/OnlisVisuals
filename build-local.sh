@@ -18,5 +18,5 @@ compiler=(java -m jdk.compiler/com.sun.tools.javac.Main -source 21 -target 21 -e
 "${compiler[@]}" -cp "$stage/main" -d "$stage/checks" "${checks[@]}"
 java -cp "$stage/main:$stage/checks" io.github.kiriiillsss.skyhook.LaunchCheck
 echo 'MixinConfigs: skyhook.mixins.json' > "$stage/manifest"
-java -m jdk.jartool/sun.tools.jar.Main --create --file build/libs/SkyHook-Forge-1.21.11-1.0.0.jar \
+java -m jdk.jartool/sun.tools.jar.Main --create --file build/libs/SkyHook-Client-Forge-1.21.11-1.1.0.jar \
     --manifest "$stage/manifest" -C "$stage/main" . -C src/main/resources .

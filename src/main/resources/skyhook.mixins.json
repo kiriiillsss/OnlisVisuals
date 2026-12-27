@@ -3,6 +3,6 @@
   "minVersion": "0.8.7",
   "package": "io.github.kiriiillsss.skyhook.mixin",
   "compatibilityLevel": "JAVA_21",
-  "mixins": ["FishingHookMixin"],
+  "client": ["FishingHookMixin", "FishingRodMixin"],
   "injectors": { "defaultRequire": 1 }
 }

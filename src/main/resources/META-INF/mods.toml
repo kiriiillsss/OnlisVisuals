@@ -1,25 +1,27 @@
 modLoader="javafml"
 loaderVersion="[61,)"
 license="All Rights Reserved"
+clientSideOnly=true
 
 [[mods]]
 modId="skyhook"
-version="1.0.0"
-displayName="SkyHook"
+version="1.1.0"
+displayName="SkyHook Client"
 authors="kiriiillsss"
+displayTest="IGNORE_ALL_VERSION"
 description='''
-Забрось обычную удочку в стену или потолок. Когда появятся искры, нажми ПКМ ещё раз для рывка к крючку.'''
+Клиентская удочка-крюк. Забрось удочку в стену или потолок и нажми ПКМ ещё раз после зацепа. Сервер может ограничивать движение.'''
 
 [[dependencies.skyhook]]
 modId="forge"
 mandatory=true
 versionRange="[61,)"
 ordering="NONE"
-side="BOTH"
+side="CLIENT"
 
 [[dependencies.skyhook]]
 modId="minecraft"
 mandatory=true
 versionRange="[1.21.11]"
 ordering="NONE"
-side="BOTH"
+side="CLIENT"

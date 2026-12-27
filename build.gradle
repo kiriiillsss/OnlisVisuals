@@ -4,7 +4,7 @@ plugins {
 }
 
 group = 'io.github.kiriiillsss'
-version = '1.0.0'
+version = '1.1.0'
 java.toolchain.languageVersion = JavaLanguageVersion.of(21)
 
 minecraft {
@@ -30,7 +30,7 @@ tasks.withType(JavaCompile).configureEach {
     options.compilerArgs.add('-proc:none')
 }
 jar {
-    archiveBaseName = 'SkyHook-Forge-1.21.11'
+    archiveBaseName = 'SkyHook-Client-Forge-1.21.11'
     manifest { attributes('MixinConfigs': 'skyhook.mixins.json') }
 }
 tasks.register('checkLaunch', JavaExec) {
