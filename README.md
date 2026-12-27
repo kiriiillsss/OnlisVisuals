@@ -1,6 +1,6 @@
 # SkyHook · Minecraft Java 1.21.11
 
-[Скачать SkyHook 1.0.0 для Forge](https://github.com/kiriiillsss/OnlisVisuals/releases/download/skyhook-v1.0.0/SkyHook-Forge-1.21.11-1.0.0.jar)
+[Скачать SkyHook 1.0.0 для Forge](https://raw.githubusercontent.com/kiriiillsss/OnlisVisuals/skyhook-v1.0.0/dist/SkyHook-Forge-1.21.11-1.0.0.jar)
 
 Обычная удочка работает как крюк. Новые предметы и рецепты не нужны.
 
